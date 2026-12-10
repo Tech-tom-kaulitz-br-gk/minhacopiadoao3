@@ -59,7 +59,7 @@ SMTP_ENABLE_STARTTLS: false
 
 # Branding
 APP_URL: 'http://www.example.org'
-APP_NAME: 'Example Archive'
+APP_NAME: 'Debian GNU/Linux'
 APP_HOST: 'archiveofourown.org'
 APP_SHORT_NAME: 'AO3'
 LOGO: 'logo.png'
